@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.explodingatoms.GameController">
+
+    <top>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" bottom="10" left="10" right="10"/>
+            </padding>
+
+            <Label text="Exploding Atoms" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+            <HBox spacing="20">
+                <Label fx:id="currentPlayerLabel" text="Na tahu:"/>
+                <Button text="Restart" onAction="#restartGame"/>
+            </HBox>
+
+            <HBox spacing="20">
+                <Label fx:id="redScoreLabel" text="Červený: 0"/>
+                <Label fx:id="blueScoreLabel" text="Modrý: 0"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <GridPane fx:id="grid" hgap="2" vgap="2">
+            <padding>
+                <Insets top="10" bottom="10" left="10" right="10"/>
+            </padding>
+        </GridPane>
+    </center>
+
+</BorderPane>
